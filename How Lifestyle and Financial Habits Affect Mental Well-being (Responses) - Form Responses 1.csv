@@ -1,0 +1,521 @@
+Timestamp,Name,  Age group  ,Gender,Occupation, Average hours of sleep per night  , Average daily screen time (in hours)  ,  How often do you exercise per week?  , How many hours do you work/study daily?  ,  Rate your physical health (1–10)  , How often do you plan your monthly expenses in advance?  ,"How frequently do you track your expenses (using notes, apps, etc.)?  ",How confident do you feel about managing your personal finances?  ,  How would you rate your current happiness level?   ,How well do you manage stress?  ,  How often do you feel anxious about money?  ,Overall life satisfaction
+11-07-2025 19:40,Anshul Lahoti ,18-24,Male,Student,7,6,Daily,7,5,Often,Occasioanally,7,8,9,Sometimes,10
+11-07-2025 20:05,Nishant,18-24,Male,Student,7.5,10,1-2 times,1,2,Sometimes,Occasioanally,4,10,5,Never,10
+11-07-2025 20:06,Chaudhary harsh,18-24,Male,Student,7,8,1-2 times,8,7,Sometimes,Occasioanally,8,8,8,Never,10
+11-07-2025 20:08,Ruchi Chaudhary ,25-34,Female,Working Professional,7,7,Never,9,8,Sometimes,Never,9,8,7,Never,10
+11-07-2025 20:09,Aayushi Chaudhary ,Under 18,Female,Student,8,7,Never,6,7,Never,Occasioanally,6,9,7,Never,9
+11-07-2025 20:13,Akhil R,18-24,Male,Student,7,2,Daily,8,8,Sometimes,Daily,8,9,8,Sometimes,10
+11-07-2025 20:14,Ashu,18-24,Female,Student,5,8,Never,8,7,Sometimes,Occasioanally,5,7,4,Sometimes,8
+11-07-2025 20:22,Kartik,18-24,Male,Student,8,12,Daily,0,6,Always,Never,4,1,1,Never,1
+11-07-2025 20:49,Vinod Kumar Sahay ,45+,Male,Working Professional,6,3,Never,12,5,Always,Occasioanally,8,5,7,Always,6
+11-07-2025 20:53,Shilpi V Sahay ,34-45,Female,Other,8,6,3-5 times,5,6,Sometimes,Occasioanally,10,7,2,Never,7
+11-07-2025 20:58,Praful Bhoyar ,25-34,Male,Student,7,5,3-5 times,10,7,Often,Occasioanally,7,7,6,Sometimes,8
+11-07-2025 20:59,Arnav V Sahay ,Under 18,Male,Student,6,2,1-2 times,6,6,Never,Never,4,10,5,Never,10
+11-07-2025 21:04,Krishna ,34-45,Male,Other,7,2,Daily,8,8,Sometimes,Occasioanally,9,9,1,Never,8
+11-07-2025 21:05,Anshita Nigam,25-34,Female,Working Professional,5,12,Never,10,4,Always,Daily,8,6,4,Always,7
+11-07-2025 21:06,Nisha sinha,25-34,Female,Working Professional,7,2,Daily,6,5,Sometimes,Occasioanally,3,4,1,Never,6
+11-07-2025 21:17,Kajal Sinha ,25-34,Female,Other,6,1,1-2 times,8,1,Always,Daily,5,7,8,Always,5
+11-07-2025 21:20,Sadhna tanwar ,18-24,Female,Student,8,4,Never,7,3,Sometimes,Daily,3,4,3,Sometimes,5
+11-07-2025 21:48,Sumit Sinha,25-34,Male,Self-employed,6,1,Never,10,4,Never,Daily,1,5,8,Always,10
+11-07-2025 22:05,Bikash Kumar Prasad ,34-45,Male,Working Professional,7,2,Never,8,5,Always,Occasioanally,6,7,7,Sometimes,10
+11-07-2025 22:08,Sindhu Prasad ,34-45,Female,Other,6,5,3-5 times,12,7,Sometimes,Never,5,6,8,Always,8
+11-07-2025 22:53,Prashant Sahay,34-45,Male,Working Professional,7,1,Never,0,8,Sometimes,Occasioanally,8,8,8,Sometimes,8
+11-08-2025 11:18,Nandini Kumari,18-24,Female,Student,6,10,Never,2,4,Sometimes,Occasioanally,7,6,4,Sometimes,8
+11-08-2025 12:33,Sidhant,18-24,Male,Student,8,4,1-2 times,2,8,Never,Occasioanally,4,5,5,Often,4
+11-08-2025 13:55,Suresh Nair,45+,Male,Working Professional,7,10,Daily,8,9,Always,Occasioanally,9,9,8,Never,8
+11-08-2025 13:55,Priyanshu Sinha ,25-34,Male,Working Professional,7,5,Daily,9,8,Often,Occasioanally,8,8,8,Often,8
+11-08-2025 13:56,Dr. Alok Kumar ,34-45,Male,Working Professional,8,3,Daily,6,1,Never,Never,1,1,1,Never,1
+11-08-2025 14:30,Ram Saahay,45+,Male,Retired,8,3,Daily,3,9,Always,Occasioanally,9,9,7,Sometimes,9
+11-08-2025 14:31,Neeraj kumar Maurya ,34-45,Male,Working Professional,7,8,Never,9,4,Always,Daily,10,7,8,Always,8
+11-08-2025 14:48,Vishal patel,34-45,Male,Working Professional,7,2,3-5 times,10,5,Sometimes,Occasioanally,6,6,6,Often,6
+11-08-2025 15:48,GOHIL BRIJESHBHAI RIKESHBHAI ,18-24,Male,Self-employed,7,3,Never,0,10,Sometimes,Never,9,9,9,Often,10
+11-08-2025 16:01,Manojbhai,34-45,Male,Working Professional,8,2,Daily,8,7,Never,Daily,10,9,4,Sometimes,10
+11-08-2025 17:27,Hitesh Sondarva ,25-34,Male,Working Professional,6,7,Never,8,8,Never,Occasioanally,5,5,5,Never,7
+11-08-2025 18:30,Bhaumik Bhatt,25-34,Male,Working Professional,6,2,1-2 times,1,5,Never,Weekly,5,5,5,Often,5
+11-08-2025 18:43,Sushma Sahay ,45+,Female,Other,8,4,1-2 times,2,7,Sometimes,Occasioanally,9,7,6,Sometimes,9
+11-08-2025 20:54,Nishant R Sahay ,25-34,Male,Working Professional,8,4,1-2 times,9,7,Always,Occasioanally,8,8,8,Sometimes,8
+11-08-2025 22:46,Pankaj Kumar Srivastava ,34-45,Male,Working Professional,8,8,3-5 times,8,7,Often,Weekly,10,8,9,Never,10
+11-08-2025 23:17,Vanshika,18-24,Female,Student,9,4,Never,2,7,Never,Occasioanally,8,8,7,Sometimes,8
+11-09-2025 00:03,Ashish ranjan,18-24,Male,Student,7,4,3-5 times,30,9,Always,Weekly,8,7,7,Often,7
+11-09-2025 00:03,Surma Bhopali,45+,Female,Retired,1,13,Never,26,1,Never,Never,10,10,1,Never,2
+11-09-2025 00:15,Richa sinha,25-34,Female,Other,7,2,Never,12,5,Sometimes,Never,3,3,6,Never,3
+11-09-2025 00:18,Richa sinha ,25-34,Female,Other,7,2,Never,15,5,Never,Occasioanally,3,3,6,Sometimes,4
+11-09-2025 21:54,Rajshree Verma ,25-34,Female,Working Professional,8,2,Daily,6,7,Often,Occasioanally,7,8,7,Often,8
+11-09-2025 23:54,SANJAY PRASAD ,34-45,Male,Working Professional,6,1,3-5 times,8,10,Always,Occasioanally,10,10,10,Never,10
+11-10-2025 12:12,Archana Sahay,45+,Female,Self-employed,8,2,Never,8,5,Often,Weekly,8,7,5,Sometimes,7
+11-10-2025 13:04,Mitali ,18-24,Female,Student,6,6,Never,3,6,Never,Occasioanally,2,6,5,Sometimes,5
+11-10-2025 13:22,Tathagata Ghosh,18-24,Male,Student,7,3,1-2 times,3,7,Never,Never,3,6,9,Never,2
+11-10-2025 13:50,Vanshika Gupta ,18-24,Female,Student,9,3,1-2 times,3,7,Never,Never,8,8,7,Sometimes,8
+11-10-2025 15:20,Lakshit ,18-24,Male,Student,7,10,Never,0,6,Sometimes,Occasioanally,8,4,4,Often,7
+11-10-2025 17:23,Ayush Iyer,18-24,Male,Student,6,14,1-2 times,5,3,Sometimes,Occasioanally,6,7,7,Sometimes,7
+11-10-2025 19:01,VIVEK KUMAR ,34-45,Male,Working Professional,5,1,Never,1,6,Often,Occasioanally,3,4,4,Sometimes,4
+11-10-2025 19:07,Reeta kumari,25-34,Female,Student,6,4,Never,6,4,Never,Occasioanally,1,4,2,Often,4
+11-10-2025 19:10,Reshma khalkho ,25-34,Female,Student,8,2,3-5 times,6,8,Sometimes,Daily,10,10,6,Sometimes,8
+11-10-2025 19:11,Sabita Khalkho ,25-34,Female,Student,8,2,1-2 times,6,5,Sometimes,Daily,7,8,7,Sometimes,7
+11-10-2025 19:16,Shanti minz,34-45,Female,Working Professional,6,1,Never,8,8,Always,Daily,9,10,2,Often,8
+11-10-2025 19:26,Uttam ,18-24,Male,Student,6,2,Daily,4,8,Often,Weekly,7,2,3,Often,3
+11-10-2025 19:42,Aman Kumar ,18-24,Male,Student,8,5,Never,5,6,Always,Weekly,10,8,10,Sometimes,7
+11-10-2025 19:46,PRATIMA TOPPO,25-34,Female,Working Professional,7,2,1-2 times,6,7,Sometimes,Weekly,6,6,7,Sometimes,6
+11-10-2025 20:28,Sabina kujur ,34-45,Female,Working Professional,8,5,Daily,1,9,Never,Daily,10,10,1,Never,7
+11-10-2025 20:35,Alexi,25-34,Male,Working Professional,6,12,1-2 times,12,9,Always,Occasioanally,7,6,5,Often,5
+11-11-2025 12:59,Prashant Bhardwaj,18-24,Male,Student,8,4,Never,3,6,Never,Never,5,8,8,Sometimes,6
+11-11-2025 13:12,Nishtha,18-24,Female,Student,6,7,3-5 times,4,8,Often,Weekly,8,7,8,Often,8
+11-11-2025 17:46,Nilima Rani,25-34,Female,Working Professional,8,2,Daily,6,8,Sometimes,Weekly,8,9,7,Sometimes,8
+11-11-2025 17:56,Mahek Kumari Raikwar ,18-24,Female,Student,8,5,Never,7,10,Never,Occasioanally,5,10,10,Often,5
+11-11-2025 18:20,Sapna Kumari ,34-45,Female,Self-employed,9,4,Never,9,6,Sometimes,Occasioanally,8,7,5,Sometimes,10
+11-11-2025 19:27,Shivam garg,18-24,Male,Student,9,4,Daily,5,8,Often,Occasioanally,8,8,8,Sometimes,8
+11-11-2025 19:38,Soumay Pandey ,18-24,Male,Student,5,6,3-5 times,3,8,Sometimes,Occasioanally,4,1,1,Never,1
+11-11-2025 19:48,Tushar Shubhra Bose,Under 18,Male,Working Professional,4,14,Never,1,1,Never,Never,1,1,1,Never,1
+11-11-2025 20:39,Dwarkadhish ,18-24,Male,Student,4,10,3-5 times,1,8,Never,Never,10,5,10,Always,1
+11-12-2025 10:11,Vartika Sharma ,18-24,Female,Student,5,7,Never,4,4,Often,Occasioanally,8,6,2,Often,5
+11-12-2025 13:48,Suraj lohra ,25-34,Male,Other,7,4,Never,8,7,Never,Never,6,6,5,Never,7
+11-12-2025 19:41,Pratyay Das,18-24,Male,Student,6,8,Never,2,4,Sometimes,Weekly,5,6,5,Sometimes,8
+11-12-2025 19:42,Lathish,18-24,Male,Student,10,5,1-2 times,2,7,Sometimes,Occasioanally,8,8,7,Sometimes,7
+11-12-2025 19:47,Rajveer ,18-24,Male,Student,8,3,1-2 times,2,9,Sometimes,Weekly,8,8,9,Never,8
+11-12-2025 19:47,Nilesh ,18-24,Male,Student,7,12,3-5 times,1,5,Never,Never,10,8,6,Never,10
+11-12-2025 19:48,Dhaksh,18-24,Male,Student,7,5,Daily,0,8,Never,Never,10,9,6,Never,8
+11-12-2025 19:50,R R Sai Kalyan Kumar,18-24,Male,Student,8,4,Daily,3,7,Sometimes,Never,7,9,9,Never,9
+11-12-2025 19:54,Swayam ,18-24,Male,Student,2,4,Never,1,2,Always,Occasioanally,9,1,1,Often,1
+11-12-2025 20:02,ACP Pradyman,18-24,Female,Student,1,14,Daily,1,1,Never,Never,1,1,1,Never,1
+11-12-2025 20:09,Rajan Singh Yadav,18-24,Male,Student,8,4,Never,3,10,Sometimes,Occasioanally,8,9,6,Sometimes,8
+11-12-2025 20:19,Ajay Kumar ,18-24,Male,Student,8,8,Never,6,5,Always,Occasioanally,8,5,8,Often,6
+11-12-2025 20:30,Simer,18-24,Female,Student,8,6,3-5 times,6,9,Never,Never,8,10,10,Never,10
+11-12-2025 20:38,Ranu Katha,18-24,Female,Student,8,6,Never,2,5,Never,Never,5,2,3,Often,6
+11-12-2025 20:39,Heroine ,18-24,Female,Self-employed,7,7,3-5 times,6,2,Never,Never,9,1,1,Always,10
+11-12-2025 20:59,Tarun Rajput,18-24,Male,Student,8,3,3-5 times,2,7,Sometimes,Weekly,10,10,10,Always,10
+11-12-2025 21:25,Harika,18-24,Female,Student,7,6,Never,1,7,Sometimes,Occasioanally,9,10,9,Never,10
+11/13/2025 11:06:49,Sid,18-24,Male,Student,8,8,Never,8,5,Often,Weekly,7,2,8,Often,6
+11/13/2025 11:07:25,Bhoomi,18-24,Female,Student,5,4,1-2 times,2,7,Often,Occasioanally,6,8,8,Sometimes,6
+11/13/2025 11:08:56,Nathu ram godseyy,45+,Female,Retired,16,24,Never,1,1,Never,Never,1,1,1,Always,1
+11/13/2025 14:34:59,Rama Sai Jahnavi,18-24,Female,Student,7,4,Never,6,6,Sometimes,Never,6,6,6,Sometimes,6
+11/13/2025 16:15:54,Anshika Kumari ,18-24,Female,Student,7,2,Never,3,9,Often,Weekly,9,6,9,Often,8
+11/13/2025 17:16:18,Niraj jha,18-24,Male,Student,5,2,Daily,3,5,Often,Daily,3,8,10,Always,7
+11/13/2025 17:59:52,Koushik Ghosh,18-24,Male,Student,6,4,3-5 times,3,9,Often,Weekly,9,9,9,Often,9
+11/14/2025 0:24:58,Vikas Maurya,18-24,Male,Student,8,7,Never,0,8,Never,Never,10,10,8,Sometimes,9
+11/15/2025 10:36:30,Navdeep,18-24,Male,Student,7,8,3-5 times,2,5,Always,Occasioanally,6,4,4,Sometimes,6
+11/15/2025 10:37:43,Madhu,18-24,Male,Student,6,15,Daily,4,5,Never,Never,6,7,5,Often,6
+11/15/2025 10:40:09,Gauri,18-24,Female,Student,7,4,Never,3,5,Sometimes,Weekly,7,6,6,Often,6
+11/15/2025 10:40:49,Md Imran Siddiqui,18-24,Male,Student,7,4,1-2 times,8,7,Always,Occasioanally,7,7,7,Never,7
+11/15/2025 10:41:27,Akhil,18-24,Male,Student,6,6,1-2 times,4,9,Never,Weekly,9,9,9,Sometimes,9
+11/15/2025 10:43:16,Phani Paladugula,18-24,Male,Student,8,5,Daily,3,8,Always,Daily,10,10,10,Sometimes,10
+11/15/2025 10:43:01,shubham,18-24,Male,Student,9,5,1-2 times,2,8,Sometimes,Occasioanally,4,3,4,Sometimes,4
+11/15/2025 10:43:14,Akhil Singh,18-24,Male,Student,6,4,1-2 times,4,8,Always,Weekly,8,8,8,Sometimes,8
+11/15/2025 10:43:31,Ayush,18-24,Male,Student,5,10,3-5 times,12,6,Sometimes,Weekly,7,7,8,Often,8
+11/15/2025 10:43:54,Sharvani,18-24,Female,Student,7,7,3-5 times,3,8,Never,Occasioanally,5,7,9,Sometimes,7
+11/15/2025 10:44:03,Parika,18-24,Female,Student,6,3,1-2 times,7,4,Never,Daily,7,9,10,Sometimes,8
+11/15/2025 11:00:01,Arshita thakur ,18-24,Female,Student,7,10,1-2 times,6,5,Often,Weekly,7,4,4,Sometimes,4
+11/15/2025 13:12:41,Ritik,18-24,Male,Student,7,4,3-5 times,3,9,Never,Weekly,8,9,9,Sometimes,9
+11/17/2025 6:17:58,Katheryn,25-34,Female,Working Professional,7,3,3-5 times,4,7,Always,Weekly,5,3,7,Often,3
+11/21/2025 10:47:55,Vartika Sharma,18-24,Female,Student,7,4,1-2 times,2,6,Sometimes,Occasioanally,7,7,6,Sometimes,6
+11/23/2025 15:24:01,Kunal kumar ,18-24,Male,Student,5,5,Daily,5,5,Sometimes,Occasioanally,5,4,5,Sometimes,4
+11/23/2025 15:34:30,Nikhil,18-24,Male,Student,7,2,Daily,2,9,Never,Occasioanally,9,9,9,Never,9
+11/27/2025 1:33:38,Rittul raj ,18-24,Male,Student,5,3,Never,2,4,Never,Occasioanally,8,5,9,Sometimes,7
+11/27/2025 19:24:08,Harsh Porwal,18-24,Male,Student,6,5,1-2 times,4,2,Never,Never,4,5,5,Sometimes,5
+12-01-2025 13:33,Parika,18-24,Female,Student,7,3,Never,2,7,Never,Never,10,8,10,Never,10
+12-01-2025 13:35,Arjun Singh,18-24,Male,Student,7,4,3-5 times,8,8,Often,Weekly,7,8,6,Sometimes,8
+12-01-2025 13:36,Priya Desai,18-24,Female,Working Professional,5,8,Never,10,8,Often,Daily,5,4,3,Often,4
+12-01-2025 13:37,Rajesh Kumar,18-24,Male,Student,5,10,Never,6,8,Sometimes,Weekly,4,4,4,Sometimes,5
+12-01-2025 13:38,Ananya Singh,25-34,Female,Working Professional,7,5,3-5 times,8,8,Often,Weekly,8,8,8,Never,8
+12-01-2025 13:38,Vikram Patel,18-24,Male,Student,6,12,Daily,7,7,Sometimes,Weekly,8,8,8,Often,8
+12-01-2025 13:39,Neha Gupta,25-34,Female,Working Professional,6,9,1-2 times,9,4,Sometimes,Weekly,4,4,3,Always,4
+12-01-2025 13:40,Ravi Khandwal,25-34,Male,Student,8,3,Daily,7,8,Sometimes,Occasioanally,8,8,8,Never,8
+12-01-2025 13:40,Meera Iyer,34-45,Female,Working Professional,7,6,3-5 times,8,8,Always,Daily,8,8,8,Sometimes,8
+12-01-2025 13:41,Deepa Nair,18-24,Female,Student,5,11,Never,6,4,Sometimes,Never,4,4,4,Sometimes,3
+12-01-2025 13:42,Suresh Kumar,45+,Male,Working Professional,8,4,Daily,8,8,Always,Daily,8,8,8,Never,9
+12-01-2025 13:43,Kavya Sharma,18-24,Female,Student,7,5,3-5 times,8,8,Often,Weekly,8,8,8,Sometimes,8
+12-01-2025 13:44,Vikrant Joshi,25-34,Male,Working Professional,6,7,1-2 times,9,8,Sometimes,Weekly,8,4,4,Sometimes,8
+12-01-2025 13:46,Rahul Verma,18-24,Male,Student,7,5,3-5 times,8,8,Often,Weekly,8,8,8,Sometimes,8
+12-01-2025 13:47,Pooja Singh,25-34,Female,Working Professional,7,6,3-5 times,8,8,Sometimes,Weekly,8,8,8,Sometimes,8
+12-01-2025 13:53,Amit Kumar,18-24,Male,Student,6,9,1-2 times,8,5,Sometimes,Occasioanally,5,6,5,Sometimes,6
+12-01-2025 13:55,Priya Sharma,25-34,Female,Working Professional,8,4,Daily,9,8,Often,Weekly,7,8,7,Never,8
+12-01-2025 14:26,Ravi Kapoor,25-34,Male,Working Professional,6,8,1-2 times,9,6,Sometimes,Weekly,7,5,5,Sometimes,7
+12-01-2025 14:30,Priya Singh,18-24,Female,Student,7,9,3-5 times,8,7,Never,Occasioanally,7,9,6,Sometimes,8
+12-01-2025 14:33,Arjun Reddy,34-45,Male,Working Professional,5,10,Never,10,4,Always,Daily,4,4,4,Often,5
+12-01-2025 14:37,Rahul Verma,25-34,Male,Working Professional,7,6,3-5 times,8,7,Sometimes,Weekly,8,9,5,Sometimes,7
+12-01-2025 14:40,Prateek Singh,18-24,Male,Student,5,9,1-2 times,6,5,Never,Occasioanally,5,7,7,Always,4
+12-01-2025 14:45,Tanvi Bhat,34-45,Female,Working Professional,7,5,Daily,9,8,Always,Daily,8,7,7,Sometimes,8
+12-01-2025 14:55,Rahul Kumar,18-24,Male,Student,8,4,3-5 times,8,8,Often,Weekly,7,8,7,Sometimes,8
+12-01-2025 14:59,Priya Sharma,25-34,Female,Working Professional,6,8,1-2 times,10,4,Sometimes,Occasioanally,3,4,3,Often,4
+12-01-2025 15:04,Arjun Patel,25-34,Male,Self-employed,5,11,1-2 times,14,6,Sometimes,Never,8,7,7,Often,7
+12-01-2025 15:08,Meera Singh,18-24,Female,Working Professional,7,6,3-5 times,8,8,Sometimes,Weekly,7,7,7,Sometimes,7
+12-01-2025 15:14,Vikram Desai,25-34,Male,Self-employed,5.5,9,3-5 times,10,5,Sometimes,Weekly,7,7,7,Sometimes,7
+12-01-2025 15:30,Aditya Verma,25-34,Male,Student,7,8,3-5 times,9,7,Sometimes,Weekly,7,7,7,Sometimes,8
+12-01-2025 15:35,Neha Patel,25-34,Female,Working Professional,6,9,1-2 times,9,5,Sometimes,Weekly,7,7,5,Sometimes,8
+12-01-2025 15:40,Rohan Singh,34-45,Male,Working Professional,5.5,7,3-5 times,9,6,Often,Weekly,8,7,6,Sometimes,7
+12-01-2025 15:54,Priya Desai,25-34,Female,Working Professional,6.5,8,3-5 times,9,6,Sometimes,Weekly,7,7,6,Sometimes,7
+12-01-2025 16:03,Rajesh Gupta,34-45,Male,Working Professional,5,10,1-2 times,9,4,Sometimes,Weekly,6,5,4,Sometimes,5
+12-01-2025 16:08,Priya Sharma,25-34,Female,Working Professional,7,8,3-5 times,8,8,Often,Weekly,8,10,6,Sometimes,7
+12-01-2025 16:14,Arjun Patel,25-34,Male,Self-employed,6,11,Never,12,5,Never,Occasioanally,5,5,6,Often,4
+12-01-2025 17:22,Arnav Sahay,Under 18,Male,Student,5,2,1-2 times,6,4,Sometimes,Occasioanally,2,10,10,Never,9
+12-01-2025 17:26,Swarit ,Under 18,Male,Student,5,4,1-2 times,10,7,Sometimes,Never,10,10,9,Never,7
+12-01-2025 18:38,Ankit Barman,Under 18,Male,Student,6,5,Never,6,7,Never,Daily,8,3,5,Sometimes,7
+12-01-2025 21:03,Meera Singh,18-24,Female,Working Professional,8,9,3-5 times,6,3,Sometimes,Daily,3,6,6,Often,7
+12-01-2025 21:29,Vikram Desai,25-34,Female,Self-employed,7,8,1-2 times,8,3,Sometimes,Occasioanally,3,3,5,Often,3
+12-01-2025 21:31,Aditya Verma,18-24,Female,Working Professional,6,9,3-5 times,9,3,Sometimes,Occasioanally,2,2,2,Sometimes,3
+12-01-2025 21:34,Neha Patel8,25-34,Male,Self-employed,8,7,Daily,7,4,Sometimes,Weekly,3,3,2,Often,3
+12-01-2025 21:37,8,25-34,Male,Retired,8,7,Daily,8,3,Sometimes,Occasioanally,3,2,2,Never,8
+12-01-2025 21:41,Samantha Kumar,18-24,Male,Working Professional,9,6,3-5 times,6,2,Sometimes,Occasioanally,9,2,2,Sometimes,9
+12-01-2025 22:50,Rajesh Mathur,45+,Male,Retired,8,7,Daily,3,8,Often,Weekly,8,8,8,Never,9
+12-01-2025 22:56,Kavya Iyer,18-24,Female,Student,7,9,3-5 times,6,7,Sometimes,Occasioanally,7,8,6,Sometimes,8
+12-01-2025 23:03,Rahul Desai,34-45,Male,Working Professional,5,10,Never,10,4,Never,Never,3,3,1,Often,2
+12-01-2025 23:36,Anjali Kumar,25-34,Female,Other,8,8,3-5 times,5,9,Sometimes,Never,9,9,9,Never,9
+12-07-2025 17:18,Anmol ,18-24,Male,Student,7,9,1-2 times,2,4,Sometimes,Occasioanally,7,7,6,Often,8
+12-07-2025 17:19,Mahesh ,25-34,Male,Self-employed,6,5,Never,2,4,Often,Occasioanally,5,6,3,Often,8
+12-07-2025 23:42,Anurag,18-24,Male,Working Professional,8,9,Never,12,4,Always,Weekly,10,4,9,Sometimes,8
+12-07-2025 23:44,Aalakh,45+,Male,Retired,10,8,Daily,0,10,Sometimes,Never,10,10,9,Sometimes,10
+12-07-2025 23:45,Kamlesh,34-45,Female,Self-employed,8,5,Never,9,6,Often,Never,7,6,5,Sometimes,7
+12-07-2025 23:49,Ritika,18-24,Female,Student,7,10,Never,4,4,Sometimes,Never,4,6,5,Sometimes,8
+12-08-2025 20:16,Hari singh,Under 18,Male,Student,8,7,Never,4,10,Often,Never,2,10,10,Often,9
+12-08-2025 20:18,Anil,18-24,Male,Self-employed,9,8,Never,3,7,Sometimes,Never,7,8,5,Sometimes,7
+12-08-2025 21:14,Loisel,25-34,Female,Other,10,7,Never,0,10,Never,Never,10,2,3,Always,3
+12-08-2025 21:17,Rudra,Under 18,Male,Student,8,5,Never,5,9,Sometimes,Never,7,10,7,Never,8
+20-08-2025 03:54,Sneha Gupta,18-24,Male,Student,6.2,9,Daily,6,9,Sometimes,Occasionally,2,7,3,Always,7
+14-08-2025 03:42,Pooja Gupta,18-24,Female,Student,7.1,12.5,Never,5.2,6,Often,Never,10,1,5,Never,9
+13-08-2025 04:07,Ayaan Das,18-24,Female,Student,6,8.8,3-5 times,5.6,5,Never,Occasionally,1,8,4,Sometimes,2
+21-08-2025 07:47,Arnav Jain,18-24,Male,Student,6.5,5.9,1-2 times,2.9,6,Often,Daily,10,3,7,Never,4
+16-08-2025 00:24,Aditya Das,18-24,Male,Student,8.2,8.8,1-2 times,2.4,2,Never,Weekly,2,4,9,Often,7
+15-08-2025 16:10,Aditi Verma,18-24,Male,Student,6.3,10.3,3-5 times,4,4,Sometimes,Daily,2,9,2,Often,1
+15-08-2025 10:15,Vivaan Chopra,18-24,Male,Student,8,9.5,3-5 times,3.7,3,Sometimes,Occasionally,3,4,8,Sometimes,2
+14-08-2025 11:24,Aditi Jain,18-24,Female,Student,5.6,8.5,Daily,3.1,7,Often,Never,10,10,9,Often,9
+21-08-2025 06:24,Aarav Verma,18-24,Female,Self-employed,7.6,10.2,Never,5.4,9,Sometimes,Never,7,5,10,Sometimes,10
+14-08-2025 01:17,Arnav Gupta,18-24,Female,Student,8.7,10.5,Never,5.9,5,Often,Never,2,7,10,Often,7
+20-08-2025 14:05,Pooja Das,18-24,Male,Student,4,11.1,3-5 times,4.2,6,Often,Never,1,4,9,Sometimes,10
+21-08-2025 07:33,Kavya Patel,18-24,Female,Student,6,8.9,1-2 times,7,10,Sometimes,Occasionally,6,1,10,Sometimes,7
+23-08-2025 00:55,Riya Agarwal,18-24,Female,Student,7.7,6.5,Never,1.7,2,Often,Never,9,9,7,Always,6
+19-08-2025 02:13,Vivaan Gupta,18-24,Male,Student,6.8,7.4,Never,3.6,3,Often,Occasionally,3,4,9,Sometimes,3
+13-08-2025 21:02,Riya Sharma,18-24,Male,Self-employed,7.4,10.6,Never,2.6,3,Never,Daily,6,9,9,Never,10
+19-08-2025 14:32,Riya Mehta,18-24,Male,Student,6.3,4.5,Daily,0.3,9,Sometimes,Occasionally,3,6,3,Sometimes,3
+17-08-2025 16:30,Sneha Mehta,18-24,Male,Self-employed,7.1,8.1,Never,3.8,7,Always,Weekly,1,1,4,Always,2
+13-08-2025 05:58,Pooja Malhotra,18-24,Male,Self-employed,6.8,5.8,Never,3.8,8,Never,Occasionally,5,3,2,Sometimes,6
+13-08-2025 05:26,Aditi Chopra,18-24,Male,Student,8.4,7.1,Never,7,10,Often,Never,10,2,10,Never,4
+13-08-2025 22:53,Kavya Gupta,18-24,Male,Student,7.3,10.8,1-2 times,5.3,9,Always,Occasionally,4,9,3,Sometimes,5
+15-08-2025 09:00,Sai Mehta,18-24,Female,Student,7.4,7.6,Never,2,6,Never,Never,7,1,5,Sometimes,3
+15-08-2025 12:49,Sai Sharma,18-24,Male,Student,6.5,7.1,1-2 times,7.7,4,Sometimes,Occasionally,6,9,5,Never,6
+18-08-2025 15:17,Shruti Malhotra,18-24,Male,Student,6.4,2.9,Never,6.4,1,Sometimes,Occasionally,10,9,6,Often,3
+19-08-2025 17:41,Aditi Sharma,18-24,Male,Student,6.5,9.2,3-5 times,5.2,8,Sometimes,Never,7,8,7,Always,8
+13-08-2025 04:32,Diya Sharma,18-24,Male,Student,7.5,8.9,Never,3.5,7,Never,Never,5,8,7,Sometimes,9
+19-08-2025 06:33,Vivaan Reddy,18-24,Female,Student,6.5,13.5,1-2 times,2.1,2,Never,Occasionally,4,1,1,Sometimes,4
+15-08-2025 03:35,Kavya Iyer,18-24,Male,Student,7.3,6.1,Daily,3.3,8,Sometimes,Daily,7,8,2,Sometimes,9
+21-08-2025 00:49,Nisha Gupta,18-24,Male,Student,9.5,7.7,3-5 times,6.2,5,Often,Weekly,7,10,9,Never,7
+20-08-2025 06:45,Vivaan Iyer,18-24,Male,Student,8,7.7,1-2 times,7.8,7,Often,Weekly,6,3,10,Often,3
+20-08-2025 20:48,Aditya Jain,18-24,Male,Student,6.6,11.7,Never,7.1,4,Sometimes,Never,8,7,2,Sometimes,7
+19-08-2025 02:06,Reyansh Verma,18-24,Female,Student,8.4,6.7,Never,3,5,Never,Weekly,4,1,6,Sometimes,1
+17-08-2025 15:51,Aditya Chopra,18-24,Male,Student,6.5,7.8,3-5 times,1.8,8,Sometimes,Weekly,10,1,1,Often,3
+15-08-2025 09:29,Arnav Kumar,18-24,Male,Student,4.6,8.8,Daily,4.3,1,Never,Occasionally,5,10,3,Sometimes,6
+17-08-2025 23:57,Vihaan Agarwal,18-24,Female,Student,5.8,7.6,3-5 times,0.5,1,Always,Daily,4,5,2,Sometimes,4
+19-08-2025 14:12,Shruti Patel,18-24,Female,Student,4.8,5.7,1-2 times,4.6,4,Often,Occasionally,1,5,3,Never,7
+16-08-2025 01:15,Shruti Reddy,18-24,Female,Student,6.6,7.6,3-5 times,3.7,3,Often,Daily,8,8,5,Often,3
+22-08-2025 02:19,Vivaan Reddy,18-24,Male,Student,7,10.2,1-2 times,3.1,10,Always,Daily,1,7,10,Always,1
+22-08-2025 18:40,Aditya Kumar,18-24,Male,Student,9,3.9,Never,0.8,2,Never,Never,5,8,6,Sometimes,9
+12-08-2025 23:04,Shruti Reddy,18-24,Female,Student,7.4,7.4,1-2 times,5,3,Often,Occasionally,6,6,9,Always,6
+21-08-2025 12:30,Nisha Singh,18-24,Male,Student,6.7,4.9,Daily,2.9,1,Sometimes,Daily,6,6,10,Never,8
+22-08-2025 01:20,Ayaan Patel,18-24,Male,Self-employed,8,10.6,Never,1.7,1,Always,Never,5,2,4,Sometimes,3
+14-08-2025 16:53,Diya Patel,18-24,Male,Student,4.3,2.4,3-5 times,0,6,Never,Occasionally,3,6,7,Sometimes,8
+20-08-2025 19:56,Ayaan Kumar,18-24,Male,Student,7.3,5.3,Never,3.9,5,Often,Daily,5,5,6,Sometimes,2
+17-08-2025 16:42,Arjun Chopra,18-24,Female,Student,7.9,8.1,1-2 times,7.5,8,Often,Occasionally,8,3,2,Sometimes,4
+16-08-2025 18:12,Ananya Das,18-24,Male,Student,5.2,11.7,Never,7.3,2,Never,Never,2,6,10,Sometimes,3
+16-08-2025 01:10,Diya Agarwal,18-24,Female,Self-employed,8.4,6.8,1-2 times,3.1,4,Sometimes,Occasionally,6,8,8,Never,10
+14-08-2025 15:45,Aditya Sharma,18-24,Male,Student,7.4,5.3,3-5 times,2.8,8,Often,Never,9,9,7,Sometimes,1
+15-08-2025 08:05,Sneha Reddy,18-24,Male,Student,6.5,12.6,Never,4.9,6,Sometimes,Occasionally,8,1,7,Never,7
+21-08-2025 13:47,Shruti Verma,18-24,Male,Student,7.8,2.7,3-5 times,2,1,Never,Never,8,3,8,Often,10
+16-08-2025 17:12,Aditya Iyer,18-24,Male,Student,9.7,0.4,3-5 times,4.6,4,Never,Occasionally,8,3,1,Never,2
+14-08-2025 01:12,Sai Iyer,18-24,Female,Student,7.2,8.3,Daily,5.5,1,Never,Occasionally,7,8,1,Never,4
+13-08-2025 22:37,Ayaan Gupta,18-24,Female,Self-employed,7.3,5.5,Never,6.5,2,Often,Weekly,8,1,8,Sometimes,9
+17-08-2025 05:02,Ishita Agarwal,18-24,Female,Student,6.4,3.9,1-2 times,3.8,5,Sometimes,Occasionally,6,5,4,Sometimes,6
+13-08-2025 23:42,Aditya Agarwal,18-24,Female,Student,6,9.1,Never,3.6,8,Never,Occasionally,2,3,5,Often,8
+16-08-2025 23:19,Arnav Singh,18-24,Male,Student,8,7.7,Daily,2.2,8,Sometimes,Occasionally,2,2,8,Sometimes,2
+22-08-2025 12:43,Ananya Gupta,18-24,Female,Student,6,5.3,Daily,2.3,3,Sometimes,Never,8,8,5,Sometimes,7
+16-08-2025 19:13,Sneha Jain,18-24,Male,Student,7.1,3.2,1-2 times,3.5,4,Never,Occasionally,1,3,10,Often,6
+19-08-2025 18:09,Aditi Malhotra,18-24,Male,Student,6.4,9.6,3-5 times,4.7,10,Sometimes,Never,6,7,4,Sometimes,9
+15-08-2025 21:31,Ananya Reddy,18-24,Male,Self-employed,7.6,9,1-2 times,5.8,6,Sometimes,Daily,6,1,6,Never,7
+22-08-2025 01:41,Nisha Sharma,18-24,Male,Student,7.4,6.7,1-2 times,2.4,10,Sometimes,Never,4,6,5,Sometimes,1
+13-08-2025 09:09,Aditi Mehta,18-24,Male,Student,8.2,12.5,Never,7,3,Often,Occasionally,10,3,7,Always,8
+21-08-2025 04:33,Vihaan Agarwal,18-24,Male,Self-employed,6.4,3.8,3-5 times,3.5,2,Never,Occasionally,3,8,10,Sometimes,10
+18-08-2025 02:45,Arjun Mehta,18-24,Female,Self-employed,6.7,2.4,Never,4,6,Sometimes,Occasionally,3,6,7,Sometimes,3
+18-08-2025 23:43,Vihaan Agarwal,18-24,Male,Student,5.8,4.9,3-5 times,2.5,5,Sometimes,Never,1,2,4,Never,2
+14-08-2025 07:23,Vihaan Malhotra,18-24,Male,Student,6.5,6.9,3-5 times,0,10,Sometimes,Occasionally,3,6,5,Never,3
+17-08-2025 04:39,Aditi Gupta,18-24,Male,Student,7.5,7.7,3-5 times,5.8,5,Sometimes,Occasionally,4,7,3,Sometimes,6
+13-08-2025 18:49,Ayaan Mehta,18-24,Male,Student,7.9,6.3,Never,5.5,10,Sometimes,Weekly,5,5,4,Sometimes,3
+19-08-2025 04:02,Sai Malhotra,18-24,Female,Student,5.9,8.1,Never,3.4,5,Often,Occasionally,3,3,4,Never,10
+16-08-2025 05:21,Diya Patel,18-24,Male,Student,8,3.2,Never,4.1,10,Sometimes,Occasionally,6,4,3,Always,5
+22-08-2025 07:46,Ayaan Iyer,18-24,Female,Student,8.6,11.3,1-2 times,5,5,Sometimes,Occasionally,5,4,10,Often,6
+20-08-2025 00:57,Kavya Mehta,18-24,Female,Student,7.5,6.8,Never,0.9,3,Often,Occasionally,3,6,5,Sometimes,8
+19-08-2025 22:11,Vivaan Verma,18-24,Male,Student,9.3,10.4,Daily,2.9,7,Sometimes,Occasionally,6,10,5,Often,7
+22-08-2025 23:05,Pooja Jain,18-24,Male,Student,6.1,8,1-2 times,5.6,6,Never,Occasionally,6,1,7,Never,8
+22-08-2025 16:36,Ayaan Sharma,18-24,Female,Student,5.5,8.4,Never,1.5,4,Never,Never,8,4,4,Sometimes,3
+17-08-2025 00:03,Aarav Singh,18-24,Female,Student,4.9,8.7,1-2 times,4.6,2,Never,Never,2,10,4,Sometimes,4
+19-08-2025 10:57,Arjun Chopra,18-24,Female,Student,8.8,8.3,1-2 times,1.3,9,Often,Never,1,4,9,Often,6
+15-08-2025 01:48,Ayaan Gupta,18-24,Female,Student,7.8,8.9,1-2 times,4.9,1,Often,Never,4,10,6,Often,7
+20-08-2025 21:41,Sneha Iyer,18-24,Male,Student,6.9,11,1-2 times,3.9,4,Always,Occasionally,7,1,4,Sometimes,9
+13-08-2025 16:17,Pooja Iyer,18-24,Male,Student,7.3,7.6,Daily,0.8,1,Sometimes,Occasionally,10,9,2,Always,1
+13-08-2025 09:48,Aarav Verma,18-24,Male,Student,5.6,9.1,1-2 times,6.3,6,Sometimes,Never,3,4,6,Never,8
+20-08-2025 09:52,Aditya Agarwal,18-24,Female,Student,9.9,6.7,Daily,2.5,4,Never,Daily,3,7,2,Often,8
+15-08-2025 11:31,Arjun Iyer,18-24,Female,Student,7.2,11.3,Daily,2.4,5,Sometimes,Never,5,3,5,Always,6
+21-08-2025 16:23,Vivaan Jain,18-24,Male,Student,7.1,5,Never,4.4,5,Sometimes,Weekly,5,10,6,Never,4
+16-08-2025 04:19,Ishita Reddy,18-24,Male,Student,7.9,12.4,Daily,6.3,9,Always,Occasionally,10,3,4,Often,3
+13-08-2025 19:05,Aditi Gupta,18-24,Male,Student,7.6,6.9,Never,2,1,Never,Occasionally,3,8,3,Never,3
+22-08-2025 14:51,Pooja Gupta,18-24,Male,Student,7.3,2.7,3-5 times,4.1,2,Sometimes,Never,9,8,7,Sometimes,6
+15-08-2025 12:52,Vivaan Mehta,18-24,Female,Student,6.1,7.4,1-2 times,4.9,6,Sometimes,Occasionally,4,1,2,Sometimes,8
+22-08-2025 17:54,Ishita Agarwal,18-24,Female,Student,7.6,5,Daily,5.4,5,Sometimes,Occasionally,3,10,6,Sometimes,7
+14-08-2025 00:52,Vivaan Agarwal,18-24,Female,Student,9.3,9.5,Daily,4.4,7,Sometimes,Daily,2,2,4,Always,1
+17-08-2025 05:05,Ishita Patel,18-24,Male,Student,8.6,5,3-5 times,3.3,3,Often,Occasionally,10,8,6,Often,6
+16-08-2025 01:12,Arnav Chopra,18-24,Male,Student,8.9,5.7,3-5 times,2.3,3,Never,Daily,9,1,4,Sometimes,7
+18-08-2025 01:06,Vihaan Singh,18-24,Female,Self-employed,6.4,1.3,Never,4.2,10,Often,Never,4,8,4,Often,7
+20-08-2025 02:53,Aditi Agarwal,18-24,Female,Student,5.8,5.6,Never,1.9,2,Sometimes,Weekly,3,8,4,Always,9
+22-08-2025 09:04,Pooja Reddy,18-24,Male,Student,6.8,0,1-2 times,0,3,Often,Occasionally,7,2,9,Never,10
+17-08-2025 00:55,Arjun Agarwal,18-24,Female,Student,7.1,2.2,Never,4.9,10,Often,Weekly,8,4,7,Always,5
+14-08-2025 17:42,Arnav Jain,18-24,Male,Self-employed,8.3,9.3,3-5 times,5.8,1,Sometimes,Never,2,6,3,Never,1
+17-08-2025 02:23,Reyansh Kapoor,18-24,Male,Self-employed,5,9.4,Never,0,5,Never,Occasionally,7,9,3,Often,2
+16-08-2025 22:18,Reyansh Agarwal,18-24,Male,Student,8.8,8.3,Daily,2,5,Always,Occasionally,5,8,6,Sometimes,4
+15-08-2025 06:30,Pooja Sharma,18-24,Male,Student,6.8,4.1,1-2 times,5.2,7,Sometimes,Weekly,5,8,6,Never,5
+20-08-2025 12:18,Reyansh Malhotra,18-24,Male,Student,6.5,6.9,3-5 times,8.1,4,Always,Occasionally,3,7,4,Sometimes,9
+15-08-2025 22:12,Diya Kapoor,18-24,Male,Student,5.8,7,Never,4,3,Never,Weekly,5,9,9,Sometimes,1
+20-08-2025 20:56,Pooja Kapoor,18-24,Female,Student,5,3.5,Daily,2.5,1,Sometimes,Never,2,2,4,Sometimes,3
+20-08-2025 15:57,Arnav Mehta,18-24,Male,Student,8,11.5,Daily,3.6,8,Often,Weekly,4,3,9,Never,5
+20-08-2025 06:15,Reyansh Kapoor,18-24,Male,Self-employed,7.1,9.6,1-2 times,6.7,3,Always,Weekly,6,10,4,Sometimes,3
+13-08-2025 16:47,Vihaan Kumar,18-24,Female,Student,5.5,6.3,1-2 times,2.7,2,Sometimes,Weekly,1,8,2,Always,4
+19-08-2025 19:38,Vivaan Jain,18-24,Male,Student,5.4,7.1,3-5 times,2.4,4,Often,Occasionally,10,6,2,Sometimes,3
+20-08-2025 02:41,Kavya Patel,18-24,Male,Student,6.6,7.6,Never,3,3,Sometimes,Occasionally,4,10,5,Never,4
+14-08-2025 20:01,Sai Jain,18-24,Female,Student,9,0.9,1-2 times,2.1,1,Never,Daily,6,9,4,Sometimes,1
+18-08-2025 23:09,Sneha Singh,18-24,Male,Student,6.7,6.3,1-2 times,4.2,3,Sometimes,Never,9,10,7,Never,8
+21-08-2025 04:24,Ananya Jain,18-24,Male,Student,5.2,5,Never,7.2,2,Sometimes,Occasionally,2,4,5,Often,4
+15-08-2025 16:08,Arnav Patel,18-24,Male,Student,6.7,4,1-2 times,4.6,8,Always,Occasionally,7,8,6,Often,7
+14-08-2025 17:55,Aarav Chopra,18-24,Male,Student,6.7,6.2,Never,3.5,6,Sometimes,Weekly,6,10,10,Sometimes,2
+18-08-2025 03:31,Sai Kumar,18-24,Female,Student,4,12.4,Never,3.4,9,Never,Never,2,3,4,Sometimes,2
+17-08-2025 04:54,Diya Mehta,18-24,Female,Student,6.9,8.9,Never,0.9,8,Never,Occasionally,8,3,2,Often,6
+15-08-2025 23:00,Aditya Kapoor,18-24,Female,Self-employed,6.7,5.3,Daily,5.8,10,Sometimes,Weekly,7,8,10,Sometimes,2
+20-08-2025 04:03,Ayaan Singh,18-24,Female,Student,7.8,8.7,1-2 times,3.8,3,Sometimes,Never,5,5,9,Often,6
+20-08-2025 17:12,Nisha Kumar,18-24,Female,Student,9.2,11.2,Daily,3.6,5,Often,Daily,5,3,10,Sometimes,2
+19-08-2025 05:23,Aditi Singh,18-24,Male,Student,8.4,9.8,1-2 times,10.4,7,Sometimes,Never,7,10,7,Often,4
+15-08-2025 09:16,Aarav Verma,18-24,Female,Student,6.7,7.2,Never,4.6,5,Always,Occasionally,9,1,4,Sometimes,7
+20-08-2025 16:14,Ayaan Gupta,18-24,Male,Self-employed,5.7,5.1,1-2 times,2.5,8,Always,Never,9,3,3,Sometimes,8
+16-08-2025 13:51,Shruti Mehta,18-24,Female,Student,10,9.1,1-2 times,3.1,5,Sometimes,Never,9,9,10,Always,3
+22-08-2025 11:27,Vivaan Verma,18-24,Female,Self-employed,7.1,8.2,Never,6.3,1,Always,Daily,6,5,3,Sometimes,9
+21-08-2025 15:06,Pooja Singh,18-24,Male,Student,7,9.7,1-2 times,4.2,5,Often,Occasionally,10,10,9,Sometimes,2
+21-08-2025 17:11,Diya Kumar,18-24,Male,Student,7,8.9,Never,1.1,4,Sometimes,Occasionally,6,2,5,Never,8
+13-08-2025 12:34,Nisha Verma,18-24,Male,Student,7.2,10.1,1-2 times,5.8,6,Never,Never,3,7,3,Sometimes,8
+15-08-2025 11:50,Riya Agarwal,18-24,Male,Self-employed,6.8,5.4,3-5 times,2.7,3,Sometimes,Occasionally,1,2,5,Sometimes,4
+22-08-2025 05:42,Shruti Patel,18-24,Female,Student,6.3,11,Never,7.7,5,Sometimes,Occasionally,7,4,2,Never,1
+13-08-2025 06:03,Ayaan Sharma,18-24,Female,Student,6.3,7.6,Never,6.2,2,Often,Occasionally,4,7,4,Never,1
+22-08-2025 01:07,Pooja Sharma,18-24,Male,Self-employed,7,13.2,3-5 times,3.1,6,Sometimes,Occasionally,1,4,10,Sometimes,2
+16-08-2025 11:26,Nisha Agarwal,18-24,Male,Student,6.3,4.9,1-2 times,6.6,6,Often,Weekly,8,7,2,Often,9
+17-08-2025 10:50,Aditi Chopra,18-24,Male,Student,6.1,12.2,Never,4.1,5,Sometimes,Occasionally,6,7,2,Sometimes,2
+15-08-2025 22:24,Sai Singh,18-24,Male,Student,7.1,7.6,Daily,5.7,6,Never,Occasionally,6,1,8,Never,2
+13-08-2025 15:22,Pooja Verma,18-24,Male,Student,6.7,5,Never,5,7,Always,Never,2,6,1,Often,6
+15-08-2025 06:54,Diya Reddy,18-24,Male,Student,8.8,5.5,3-5 times,2.3,5,Sometimes,Weekly,1,9,7,Never,7
+23-08-2025 06:38,Diya Chopra,18-24,Female,Student,4,6,Daily,2.7,1,Sometimes,Occasionally,2,2,5,Sometimes,7
+19-08-2025 08:10,Vihaan Malhotra,18-24,Male,Self-employed,8.3,8.3,Never,6.1,8,Sometimes,Occasionally,4,3,8,Never,9
+22-08-2025 20:36,Ananya Iyer,18-24,Male,Student,8.5,8.6,Never,3.3,4,Never,Never,2,10,1,Never,6
+21-08-2025 01:20,Ananya Chopra,18-24,Female,Student,4.5,5.3,Never,3.2,9,Sometimes,Daily,1,5,7,Never,8
+16-08-2025 11:13,Pooja Singh,18-24,Male,Self-employed,6.6,6.9,Never,2.1,10,Sometimes,Never,7,9,5,Sometimes,6
+15-08-2025 07:21,Riya Malhotra,18-24,Female,Student,6.6,13.4,Never,4.8,6,Sometimes,Weekly,8,4,4,Never,2
+20-08-2025 08:16,Ananya Iyer,18-24,Female,Student,5.3,12.2,3-5 times,8.1,1,Always,Occasionally,6,1,7,Sometimes,1
+18-08-2025 13:37,Arjun Patel,18-24,Male,Student,6.1,8.3,Never,1.9,3,Sometimes,Never,4,4,10,Sometimes,5
+17-08-2025 09:20,Pooja Chopra,18-24,Male,Student,5.7,7.1,1-2 times,4,3,Never,Weekly,6,6,2,Sometimes,9
+22-08-2025 22:52,Riya Chopra,18-24,Male,Student,9.1,7.4,Daily,6.8,10,Sometimes,Occasionally,3,5,1,Sometimes,8
+23-08-2025 07:01,Reyansh Reddy,18-24,Male,Student,8.1,8.8,3-5 times,3.8,4,Always,Weekly,8,1,1,Often,4
+20-08-2025 04:50,Shruti Mehta,18-24,Male,Student,8.5,3.9,1-2 times,4.9,6,Never,Daily,10,4,1,Never,5
+18-08-2025 02:35,Riya Iyer,18-24,Female,Student,7.9,6.2,Never,1.9,7,Never,Weekly,2,6,5,Sometimes,5
+14-08-2025 12:18,Aarav Mehta,18-24,Male,Student,5.6,2,1-2 times,4.9,10,Never,Never,5,10,10,Never,6
+15-08-2025 21:37,Ananya Patel,18-24,Male,Self-employed,6.4,8.2,1-2 times,3.6,4,Never,Weekly,1,10,7,Never,3
+14-08-2025 11:25,Pooja Kapoor,18-24,Male,Self-employed,7.6,8.9,1-2 times,6,6,Often,Occasionally,6,4,2,Sometimes,5
+15-08-2025 16:38,Shruti Reddy,18-24,Female,Student,5.5,5.6,Never,6.4,1,Often,Weekly,2,9,10,Sometimes,2
+21-08-2025 08:43,Diya Das,18-24,Male,Student,7.9,11.7,Daily,9.2,8,Sometimes,Occasionally,4,5,8,Often,10
+19-08-2025 06:35,Sneha Das,18-24,Male,Student,6.7,3.3,1-2 times,5.2,7,Sometimes,Weekly,6,8,4,Sometimes,1
+19-08-2025 00:28,Sai Iyer,18-24,Male,Student,6.6,2.6,Never,4.7,9,Sometimes,Occasionally,10,9,3,Always,1
+15-08-2025 21:02,Kavya Kapoor,18-24,Female,Student,7.9,7.7,1-2 times,4.4,3,Always,Occasionally,8,10,10,Never,10
+21-08-2025 09:17,Reyansh Chopra,18-24,Male,Student,7.5,10.1,1-2 times,3.3,2,Always,Never,8,5,8,Never,7
+19-08-2025 12:55,Aditya Mehta,18-24,Female,Self-employed,6.6,12.1,3-5 times,4.7,1,Sometimes,Weekly,6,6,2,Never,2
+17-08-2025 18:17,Nisha Chopra,18-24,Female,Student,8.4,5.6,3-5 times,3.4,3,Often,Occasionally,4,1,3,Never,4
+23-08-2025 02:27,Diya Verma,18-24,Male,Self-employed,5.7,10.2,3-5 times,4.3,5,Often,Occasionally,8,7,3,Sometimes,5
+19-08-2025 12:38,Arnav Chopra,18-24,Female,Student,7.7,6.9,Never,6.6,2,Sometimes,Weekly,8,4,10,Sometimes,7
+17-08-2025 10:21,Ananya Patel,18-24,Male,Student,7.7,6.5,1-2 times,2,3,Never,Occasionally,10,2,1,Never,2
+17-08-2025 00:08,Sai Gupta,18-24,Female,Student,6.6,9.7,1-2 times,6.3,4,Sometimes,Never,1,5,6,Always,6
+15-08-2025 09:11,Aarav Sharma,18-24,Female,Self-employed,7.4,9,Never,6.6,7,Often,Occasionally,4,3,2,Often,1
+14-08-2025 11:04,Arnav Das,18-24,Male,Student,5.5,2.3,Never,3.8,3,Always,Occasionally,4,6,1,Sometimes,7
+18-08-2025 16:26,Aditya Das,18-24,Male,Student,8.1,11.4,3-5 times,0,9,Often,Occasionally,7,8,2,Never,9
+18-08-2025 12:03,Pooja Agarwal,18-24,Female,Student,6.8,11.1,Never,2.8,8,Often,Never,7,7,6,Never,5
+13-08-2025 22:07,Shruti Patel,18-24,Male,Student,6.4,5.1,1-2 times,6.6,4,Sometimes,Never,8,3,4,Never,5
+21-08-2025 11:40,Riya Das,18-24,Male,Student,8.3,8.2,Never,4,1,Often,Never,5,8,6,Never,4
+13-08-2025 10:09,Riya Patel,18-24,Male,Self-employed,6.2,8.5,Never,2,1,Often,Weekly,7,2,9,Sometimes,3
+22-08-2025 16:26,Arjun Chopra,18-24,Male,Student,5.3,7.8,Never,3,1,Sometimes,Never,8,10,10,Never,9
+14-08-2025 03:14,Aarav Agarwal,18-24,Female,Student,5.1,5.3,Daily,5.7,1,Sometimes,Occasionally,9,9,10,Sometimes,5
+14-08-2025 15:02,Vihaan Kapoor,18-24,Male,Student,7.7,5,3-5 times,5.1,8,Often,Daily,3,4,8,Always,8
+20-08-2025 00:38,Pooja Patel,18-24,Male,Self-employed,5.5,6.9,Daily,3.5,3,Never,Never,3,1,1,Often,9
+14-08-2025 16:59,Reyansh Kapoor,18-24,Male,Student,9.1,10.5,1-2 times,3.3,6,Often,Occasionally,4,8,8,Always,5
+21-08-2025 21:35,Nisha Das,18-24,Female,Student,4.5,8.6,Never,3.2,3,Never,Weekly,5,7,9,Never,10
+20-08-2025 15:07,Vivaan Iyer,18-24,Male,Student,9,5.9,1-2 times,2.2,5,Sometimes,Daily,10,5,6,Sometimes,9
+17-08-2025 16:34,Arnav Agarwal,18-24,Female,Student,7.3,9.3,1-2 times,7.2,7,Often,Weekly,1,10,10,Sometimes,2
+19-08-2025 16:09,Vihaan Das,18-24,Male,Student,6.9,0,3-5 times,3.4,2,Never,Weekly,7,5,5,Never,9
+13-08-2025 14:38,Arjun Kapoor,18-24,Female,Student,6.3,10.4,Never,6.4,6,Never,Weekly,9,7,6,Never,4
+17-08-2025 06:22,Sneha Chopra,18-24,Male,Student,7.5,1.8,1-2 times,7,6,Sometimes,Occasionally,8,5,6,Often,6
+17-08-2025 05:30,Nisha Iyer,18-24,Male,Student,7,5.9,Never,6,3,Often,Weekly,5,8,9,Sometimes,6
+19-08-2025 16:01,Diya Kapoor,18-24,Male,Self-employed,8.3,3.6,Never,3.1,6,Never,Never,4,6,4,Sometimes,6
+18-08-2025 05:06,Sneha Reddy,18-24,Female,Self-employed,7.1,3.1,3-5 times,4.8,10,Always,Daily,7,5,2,Sometimes,2
+18-08-2025 21:47,Nisha Kumar,18-24,Female,Student,7.2,10.5,1-2 times,4,10,Never,Occasionally,5,9,9,Sometimes,7
+15-08-2025 17:57,Aditi Das,18-24,Male,Student,6.6,5.6,1-2 times,2.2,5,Always,Occasionally,7,2,2,Never,6
+19-08-2025 04:22,Reyansh Malhotra,18-24,Female,Self-employed,6.9,8,1-2 times,4.6,2,Always,Never,1,1,10,Sometimes,1
+22-08-2025 16:21,Kavya Das,18-24,Female,Student,7.4,6.9,1-2 times,1.6,9,Sometimes,Weekly,1,8,9,Never,2
+13-08-2025 00:26,Ayaan Kapoor,18-24,Male,Student,4.9,8.4,3-5 times,6.4,8,Sometimes,Never,10,3,2,Never,7
+20-08-2025 15:03,Arnav Jain,18-24,Male,Student,5.4,7.2,Daily,3.1,3,Sometimes,Weekly,3,7,8,Always,1
+21-08-2025 02:06,Ayaan Kapoor,18-24,Male,Student,7.9,3.2,Daily,4.4,8,Sometimes,Weekly,2,10,9,Sometimes,1
+14-08-2025 04:34,Nisha Das,18-24,Male,Self-employed,7.2,10,3-5 times,4.6,9,Never,Never,2,8,10,Often,1
+20-08-2025 15:27,Arnav Mehta,18-24,Female,Student,6.8,5.5,Never,3.5,3,Never,Weekly,7,6,9,Sometimes,8
+22-08-2025 22:54,Sneha Verma,18-24,Female,Student,7,2.3,3-5 times,5.2,3,Never,Weekly,10,10,10,Sometimes,4
+18-08-2025 23:55,Ananya Patel,18-24,Female,Student,7.4,5.7,1-2 times,3.1,2,Sometimes,Occasionally,2,9,9,Never,4
+21-08-2025 10:20,Ayaan Singh,18-24,Male,Student,6.4,11.5,Never,5.7,8,Never,Occasionally,4,7,2,Never,2
+15-08-2025 22:09,Diya Agarwal,18-24,Male,Student,6.1,9.6,3-5 times,1.3,10,Sometimes,Never,2,10,4,Never,1
+21-08-2025 15:10,Aditi Verma,18-24,Female,Student,7.2,6,Never,4.3,1,Always,Never,6,5,7,Often,10
+20-08-2025 04:19,Arjun Gupta,18-24,Female,Student,5.8,6,Daily,7.9,8,Sometimes,Occasionally,8,8,2,Often,9
+16-08-2025 18:11,Arnav Kumar,18-24,Female,Student,7.5,6,1-2 times,2,7,Sometimes,Daily,10,2,1,Sometimes,7
+14-08-2025 03:45,Arjun Malhotra,18-24,Female,Student,5,13.2,1-2 times,2.6,7,Sometimes,Never,4,7,3,Sometimes,4
+16-08-2025 05:26,Sai Verma,18-24,Female,Student,8.2,8.1,3-5 times,5,3,Often,Weekly,5,4,4,Always,6
+17-08-2025 20:01,Pooja Kumar,18-24,Male,Student,7.6,8.3,Daily,4.4,1,Always,Occasionally,4,9,8,Never,2
+14-08-2025 16:29,Diya Iyer,18-24,Male,Student,7.3,10.1,1-2 times,4.7,4,Often,Occasionally,3,1,6,Sometimes,7
+18-08-2025 01:11,Sneha Kumar,18-24,Female,Student,8.2,7.7,1-2 times,5,9,Always,Weekly,5,7,2,Sometimes,2
+12-08-2025 22:11,Vivaan Patel,18-24,Female,Student,9,6.2,Never,5.3,5,Never,Weekly,9,6,9,Often,10
+21-08-2025 02:28,Pooja Kumar,18-24,Male,Student,8.2,6.4,1-2 times,6.2,1,Often,Occasionally,8,8,2,Always,8
+22-08-2025 20:27,Shruti Malhotra,18-24,Male,Student,4.8,6.8,Never,4.8,5,Often,Occasionally,8,5,5,Never,8
+21-08-2025 01:49,Aarav Jain,18-24,Female,Student,5.5,6.9,3-5 times,3.5,8,Never,Occasionally,8,1,4,Often,1
+15-08-2025 21:13,Shruti Kumar,18-24,Male,Student,6.3,9.2,1-2 times,5.3,8,Always,Never,8,1,7,Often,8
+18-08-2025 13:59,Kavya Sharma,18-24,Male,Student,7,7.2,3-5 times,7.8,5,Never,Never,7,9,8,Never,2
+21-08-2025 13:21,Ishita Mehta,18-24,Male,Student,7.6,9.2,Never,3.7,9,Sometimes,Occasionally,8,10,5,Sometimes,6
+14-08-2025 22:05,Riya Jain,18-24,Female,Student,6.1,6.8,Never,2.1,1,Never,Occasionally,8,6,10,Sometimes,1
+18-08-2025 15:55,Pooja Iyer,18-24,Female,Student,7.2,7.2,3-5 times,6.2,4,Sometimes,Weekly,8,10,5,Always,5
+23-08-2025 06:30,Aditi Kapoor,18-24,Male,Student,6.1,1,Never,3.8,3,Often,Occasionally,10,5,2,Never,7
+14-08-2025 02:21,Arnav Das,18-24,Female,Student,6.3,9.7,Never,0,2,Sometimes,Occasionally,7,1,8,Often,10
+22-08-2025 19:00,Arnav Mehta,18-24,Male,Student,5.3,8,Never,5.7,8,Sometimes,Occasionally,1,6,2,Sometimes,1
+20-08-2025 00:02,Pooja Das,18-24,Male,Student,5.9,10,Daily,2.9,7,Sometimes,Weekly,4,6,10,Often,2
+16-08-2025 06:47,Aarav Kumar,18-24,Female,Student,5.4,0,3-5 times,3.8,9,Often,Weekly,4,3,6,Sometimes,7
+22-08-2025 11:07,Diya Chopra,18-24,Female,Self-employed,5.8,13.3,1-2 times,4.7,2,Never,Occasionally,5,8,8,Sometimes,6
+20-08-2025 03:46,Riya Malhotra,18-24,Female,Student,8.3,6.6,Never,4.4,4,Sometimes,Weekly,10,1,6,Often,3
+18-08-2025 15:55,Reyansh Jain,18-24,Female,Student,5.9,10.3,Never,5.4,6,Always,Never,6,1,4,Often,10
+19-08-2025 19:35,Sneha Agarwal,18-24,Male,Student,10,3.9,3-5 times,3.1,3,Often,Occasionally,4,6,4,Often,2
+15-08-2025 03:36,Arjun Reddy,18-24,Male,Student,7.6,8.8,3-5 times,5,8,Sometimes,Occasionally,2,10,6,Never,10
+14-08-2025 15:02,Aditi Sharma,18-24,Male,Student,7.2,3.8,Never,3.5,3,Often,Occasionally,6,1,4,Often,4
+17-08-2025 03:24,Riya Reddy,18-24,Male,Student,6,5.1,Never,5.5,2,Often,Weekly,8,6,8,Never,3
+21-08-2025 13:30,Shruti Chopra,18-24,Male,Self-employed,7.8,12.7,Never,5.2,3,Often,Weekly,8,1,9,Sometimes,7
+14-08-2025 17:24,Aarav Verma,18-24,Female,Student,6.3,6.4,3-5 times,2.1,6,Sometimes,Never,7,6,1,Sometimes,8
+19-08-2025 00:35,Pooja Gupta,18-24,Male,Self-employed,7.1,7.7,3-5 times,6.2,2,Never,Occasionally,6,3,4,Sometimes,2
+21-08-2025 17:55,Sneha Gupta,18-24,Female,Student,10,9.6,Never,2.9,8,Never,Occasionally,2,8,4,Sometimes,10
+18-08-2025 22:07,Vivaan Mehta,18-24,Female,Student,6.9,8.5,Never,5.6,1,Never,Never,7,6,2,Always,7
+12-08-2025 21:27,Riya Singh,18-24,Female,Student,8.4,7.5,Never,4.7,7,Sometimes,Never,5,1,6,Never,8
+19-08-2025 16:51,Sai Das,18-24,Male,Self-employed,6.2,8.1,Daily,7.7,2,Never,Occasionally,6,5,3,Often,6
+16-08-2025 13:48,Diya Singh,18-24,Male,Student,7,14.2,Never,3.6,10,Sometimes,Never,10,8,7,Sometimes,6
+18-08-2025 10:43,Riya Mehta,18-24,Male,Student,9.1,6.8,3-5 times,3.3,6,Sometimes,Never,8,3,5,Never,10
+13-08-2025 02:37,Pooja Mehta,18-24,Male,Student,6.2,7.6,1-2 times,4,2,Never,Never,8,6,4,Never,1
+14-08-2025 03:50,Aditya Das,18-24,Female,Student,9.2,10.2,1-2 times,3.4,2,Often,Occasionally,3,5,5,Always,4
+17-08-2025 00:25,Aarav Malhotra,18-24,Male,Student,7.8,10.3,Never,5.6,10,Sometimes,Weekly,7,6,8,Often,1
+22-08-2025 21:14,Aditi Sharma,18-24,Male,Student,6.3,10.6,Never,0.8,8,Never,Occasionally,1,10,3,Always,4
+22-08-2025 08:24,Ishita Patel,18-24,Female,Student,7.8,8.9,1-2 times,1.9,2,Often,Daily,1,1,7,Always,2
+22-08-2025 01:36,Aditya Kapoor,18-24,Male,Student,8.2,3.6,3-5 times,1.9,7,Never,Occasionally,7,7,6,Never,5
+16-08-2025 09:16,Vivaan Kapoor,18-24,Female,Student,7.7,11.9,1-2 times,5.9,3,Often,Weekly,10,9,1,Sometimes,10
+15-08-2025 14:41,Aarav Patel,18-24,Female,Student,5.1,3.6,1-2 times,7.4,8,Often,Weekly,9,2,7,Often,9
+13-08-2025 13:07,Sai Jain,18-24,Female,Student,6.1,7.9,Never,3.8,7,Sometimes,Occasionally,7,10,7,Sometimes,10
+15-08-2025 15:04,Aarav Reddy,18-24,Male,Student,6.7,4.7,Daily,3.7,8,Often,Occasionally,10,5,1,Sometimes,3
+22-08-2025 21:03,Arjun Patel,18-24,Male,Student,6.9,6.8,3-5 times,4.1,7,Sometimes,Weekly,5,10,9,Sometimes,8
+19-08-2025 08:13,Arjun Das,18-24,Female,Student,7.7,8,Never,6.3,6,Sometimes,Never,8,4,6,Sometimes,3
+13-08-2025 18:48,Vihaan Reddy,18-24,Male,Student,7.2,8,Daily,2.1,7,Never,Occasionally,2,6,2,Sometimes,6
+13-08-2025 20:41,Sai Das,18-24,Female,Student,5.4,8.3,1-2 times,4.5,5,Never,Occasionally,9,6,5,Never,4
+21-08-2025 05:09,Ayaan Kapoor,18-24,Female,Student,7.5,11.8,1-2 times,6,7,Always,Occasionally,6,2,4,Sometimes,8
+18-08-2025 10:00,Ishita Gupta,18-24,Female,Student,7.7,8.4,3-5 times,5,1,Sometimes,Never,9,2,7,Sometimes,6
+22-08-2025 04:07,Vihaan Kapoor,18-24,Male,Student,7.7,6.3,3-5 times,4.4,1,Sometimes,Daily,2,4,8,Sometimes,8
+13-08-2025 16:11,Reyansh Mehta,18-24,Male,Student,8.3,9.9,3-5 times,6,9,Sometimes,Occasionally,3,1,1,Never,1
+21-08-2025 12:59,Vihaan Reddy,18-24,Female,Student,8,10.6,Never,0,5,Sometimes,Occasionally,8,9,5,Often,6
+18-08-2025 22:45,Aarav Agarwal,18-24,Male,Student,7.6,3.3,Never,5.4,5,Never,Daily,1,7,3,Never,1
+21-08-2025 14:25,Ananya Reddy,18-24,Male,Student,6.9,8.8,Daily,2.7,3,Sometimes,Occasionally,10,7,1,Sometimes,1
+14-08-2025 07:38,Riya Kumar,18-24,Male,Student,5,9.1,Never,0.3,5,Often,Daily,7,3,3,Often,8
+14-08-2025 08:21,Sai Verma,18-24,Female,Student,7.5,6.1,1-2 times,5,3,Never,Occasionally,7,3,6,Sometimes,7
+20-08-2025 09:27,Shruti Malhotra,18-24,Female,Student,7.2,11.1,1-2 times,6.7,9,Never,Never,1,1,7,Sometimes,3
+18-08-2025 07:05,Arnav Verma,18-24,Male,Student,7.3,6.5,1-2 times,3.7,9,Never,Weekly,9,3,8,Often,6
+19-08-2025 03:25,Ananya Jain,18-24,Male,Student,5.5,7.4,1-2 times,5.9,6,Sometimes,Occasionally,8,3,4,Sometimes,9
+14-08-2025 18:23,Vihaan Kapoor,18-24,Female,Student,5.7,6.5,Daily,7.2,1,Often,Weekly,4,4,3,Often,7
+15-08-2025 21:40,Shruti Kapoor,18-24,Female,Student,8.3,7,Never,6.6,7,Never,Daily,10,4,5,Often,3
+18-08-2025 21:23,Vivaan Singh,18-24,Male,Student,7,3.7,Never,7.3,7,Never,Weekly,5,3,9,Sometimes,6
+22-08-2025 19:31,Aditi Kumar,18-24,Male,Student,7.8,2.7,Never,5.5,10,Sometimes,Occasionally,2,10,6,Sometimes,4
+19-08-2025 18:56,Ishita Verma,18-24,Female,Student,7,11.8,Daily,4.2,10,Often,Weekly,9,8,9,Never,3
+17-08-2025 16:50,Nisha Chopra,18-24,Female,Self-employed,7,4.5,1-2 times,0.8,4,Sometimes,Occasionally,6,8,6,Sometimes,9
+15-08-2025 07:08,Diya Sharma,18-24,Female,Student,8.1,4,Never,3.5,8,Sometimes,Occasionally,3,1,2,Sometimes,10
+19-08-2025 00:33,Pooja Jain,18-24,Female,Student,6.4,0.5,3-5 times,2.3,6,Often,Weekly,7,7,5,Sometimes,2
+21-08-2025 11:32,Kavya Verma,18-24,Male,Student,7.1,5.1,Daily,8.3,4,Sometimes,Never,9,2,9,Sometimes,1
+21-08-2025 04:37,Pooja Singh,18-24,Male,Student,6.4,3,3-5 times,3.6,4,Often,Weekly,3,1,8,Sometimes,2
+20-08-2025 17:40,Sneha Malhotra,18-24,Female,Student,6.5,11.9,Daily,4.2,2,Often,Weekly,2,3,7,Never,7
+15-08-2025 04:13,Arjun Kumar,18-24,Female,Student,6.6,10,Never,5.1,2,Never,Weekly,7,4,1,Sometimes,10
+20-08-2025 23:58,Reyansh Malhotra,18-24,Female,Student,7.3,4.9,3-5 times,4.1,4,Never,Occasionally,7,6,4,Sometimes,1
+16-08-2025 10:25,Nisha Chopra,18-24,Female,Student,6.4,13.8,1-2 times,7.4,5,Never,Weekly,4,10,7,Often,6
+17-08-2025 10:15,Ayaan Reddy,18-24,Male,Student,8.5,9.9,3-5 times,2.8,8,Sometimes,Occasionally,9,5,7,Never,7
+20-08-2025 12:42,Aditi Kapoor,18-24,Male,Student,5.9,6,3-5 times,4.4,6,Always,Weekly,8,4,6,Sometimes,9
+20-08-2025 06:45,Kavya Das,18-24,Female,Student,6.8,0,3-5 times,2.5,4,Sometimes,Never,1,8,8,Always,8
+17-08-2025 03:16,Pooja Jain,18-24,Female,Student,6.5,13.9,3-5 times,1.4,7,Never,Never,1,4,6,Never,6
+17-08-2025 20:55,Shruti Mehta,18-24,Female,Student,8.7,2.8,Never,2.8,8,Often,Never,5,10,10,Sometimes,3
+23-08-2025 02:57,Diya Jain,18-24,Female,Student,7.2,2.1,1-2 times,3.9,2,Sometimes,Occasionally,6,2,3,Never,8
+18-08-2025 18:37,Arnav Jain,18-24,Female,Student,8.2,10.1,Daily,3.1,7,Never,Occasionally,3,3,4,Sometimes,7
+18-08-2025 00:35,Aditya Mehta,18-24,Male,Student,5.2,14.3,Daily,2.6,2,Sometimes,Weekly,9,6,3,Sometimes,3
+14-08-2025 06:20,Sneha Patel,18-24,Male,Student,7.3,11.2,Never,1.2,2,Sometimes,Occasionally,10,8,1,Sometimes,9
+15-08-2025 16:59,Sneha Reddy,18-24,Male,Student,8.1,8.7,Never,3.8,8,Often,Occasionally,6,8,10,Sometimes,2
+15-08-2025 10:39,Riya Singh,18-24,Male,Student,7.1,8.8,Never,1,2,Never,Never,4,9,5,Often,3
+13-08-2025 14:47,Aarav Das,18-24,Male,Student,8.3,9.6,3-5 times,5.5,9,Never,Occasionally,7,7,1,Never,2
+16-08-2025 17:37,Diya Gupta,18-24,Male,Student,6.4,9.3,3-5 times,4.2,1,Sometimes,Occasionally,8,2,1,Never,1
+13-08-2025 03:02,Kavya Patel,18-24,Male,Student,8.7,7.8,Never,1.1,9,Never,Never,9,8,2,Often,4
+19-08-2025 13:56,Ishita Kapoor,18-24,Male,Student,9.8,7.3,1-2 times,3.4,1,Sometimes,Never,6,7,4,Sometimes,5
+19-08-2025 04:33,Ayaan Singh,18-24,Male,Student,6.6,6.8,3-5 times,2.5,10,Sometimes,Never,6,8,6,Often,6
+15-08-2025 12:08,Ayaan Agarwal,18-24,Male,Student,6.5,4.7,3-5 times,4.6,10,Sometimes,Never,8,3,8,Sometimes,5
+19-08-2025 13:59,Ayaan Iyer,18-24,Male,Student,8.7,6.2,1-2 times,6.7,2,Always,Occasionally,5,7,3,Often,1
+15-08-2025 09:26,Aarav Iyer,18-24,Female,Student,8.9,1.9,1-2 times,0.2,6,Sometimes,Never,3,10,1,Sometimes,3
+12-08-2025 23:15,Sai Verma,18-24,Male,Student,6.4,6.7,1-2 times,4.2,6,Never,Weekly,3,9,3,Often,1
+13-08-2025 16:41,Arnav Malhotra,18-24,Male,Student,6.5,4,Never,3.7,1,Sometimes,Weekly,6,3,3,Always,5
+20-08-2025 22:35,Pooja Das,18-24,Male,Student,6.7,3.7,1-2 times,5.3,7,Often,Occasionally,2,10,5,Sometimes,5
+20-08-2025 01:37,Aditi Kapoor,18-24,Female,Student,5.4,7.5,3-5 times,4.4,8,Often,Daily,6,6,4,Never,6
+13-08-2025 13:22,Arnav Malhotra,18-24,Male,Student,5.9,11.2,Daily,2.5,2,Never,Occasionally,6,2,4,Sometimes,8
+15-08-2025 11:48,Kavya Chopra,18-24,Female,Student,5.8,9.8,1-2 times,3.4,8,Always,Occasionally,8,2,9,Never,10
+13-08-2025 15:42,Kavya Das,18-24,Male,Student,6.1,2.3,3-5 times,2.4,9,Sometimes,Daily,7,5,7,Never,1
+23-08-2025 04:32,Aarav Verma,18-24,Male,Student,7,4,Never,6.2,6,Never,Never,8,5,4,Sometimes,4
+13-08-2025 05:52,Ananya Patel,18-24,Male,Student,7.3,9.8,1-2 times,4,5,Never,Daily,9,7,3,Sometimes,10
+22-08-2025 16:02,Riya Malhotra,18-24,Male,Student,8.9,4.1,Never,7.8,9,Never,Never,6,2,6,Sometimes,1
+16-08-2025 15:31,Arnav Mehta,18-24,Female,Student,5.8,6.3,Never,3.9,9,Often,Occasionally,3,7,3,Sometimes,9
+13-08-2025 16:38,Shruti Singh,18-24,Female,Student,8.2,8.7,3-5 times,2.6,1,Never,Never,10,5,6,Sometimes,7
+18-08-2025 17:41,Kavya Iyer,18-24,Female,Student,6.7,4.1,Daily,1,3,Never,Weekly,3,6,9,Never,7
+15-08-2025 14:17,Nisha Singh,18-24,Male,Student,6.9,7.3,Never,0.4,9,Often,Occasionally,1,8,6,Never,5
+16-08-2025 01:20,Pooja Malhotra,18-24,Male,Student,7.8,3,1-2 times,0.8,2,Sometimes,Weekly,5,10,4,Never,7
+20-08-2025 11:58,Aditi Singh,18-24,Female,Student,5.7,5.2,3-5 times,4.5,4,Never,Occasionally,4,4,5,Sometimes,2
+18-08-2025 09:51,Ishita Malhotra,18-24,Male,Student,7.5,8,Never,5,4,Never,Occasionally,9,7,6,Never,4
+15-08-2025 07:48,Sneha Mehta,18-24,Male,Student,7.2,2.2,1-2 times,0.8,2,Never,Never,9,6,3,Sometimes,7
+19-08-2025 00:32,Ananya Mehta,18-24,Male,Self-employed,7.6,8.3,3-5 times,5.8,3,Never,Occasionally,5,10,8,Sometimes,3
+14-08-2025 09:25,Arnav Verma,18-24,Male,Student,7.3,6.9,1-2 times,3,3,Sometimes,Daily,10,2,4,Often,2
+21-08-2025 02:49,Sai Singh,18-24,Female,Student,9.9,8.7,Never,4.3,1,Never,Occasionally,4,8,8,Never,10
+22-08-2025 22:14,Vihaan Malhotra,18-24,Female,Student,6.2,7.7,1-2 times,7.2,6,Never,Weekly,7,10,10,Sometimes,2
+19-08-2025 09:13,Aditi Kapoor,18-24,Female,Student,6.4,11.1,3-5 times,5.8,8,Often,Weekly,6,9,10,Often,1
+19-08-2025 10:38,Reyansh Patel,18-24,Male,Student,6.3,7.4,1-2 times,3.5,3,Sometimes,Occasionally,4,5,3,Often,5
+18-08-2025 06:22,Sai Malhotra,18-24,Male,Student,6.3,5.7,Never,2.2,5,Sometimes,Occasionally,10,10,10,Always,6
+15-08-2025 15:39,Kavya Mehta,18-24,Male,Student,6.2,7.4,3-5 times,0,1,Sometimes,Never,2,4,7,Never,6
+21-08-2025 19:33,Shruti Kapoor,18-24,Male,Student,8.4,8.6,Never,2.6,10,Sometimes,Never,1,6,9,Never,9
+18-08-2025 06:27,Nisha Reddy,18-24,Male,Student,8.7,7.1,3-5 times,3.6,7,Sometimes,Never,4,8,4,Often,4
+22-08-2025 01:48,Ananya Verma,18-24,Female,Student,6.3,7.1,Never,2,10,Sometimes,Occasionally,4,3,8,Sometimes,1
+17-08-2025 12:27,Sai Mehta,18-24,Female,Student,6,4.9,Daily,3.7,1,Sometimes,Occasionally,1,10,3,Sometimes,6
+15-08-2025 01:17,Arnav Singh,18-24,Male,Student,7.6,5,1-2 times,4.2,9,Always,Occasionally,6,1,7,Often,5
+13-08-2025 23:03,Reyansh Mehta,18-24,Female,Student,6.3,2.8,Never,3.6,8,Never,Occasionally,4,4,3,Often,10
+13-08-2025 23:46,Aarav Malhotra,18-24,Female,Self-employed,7.8,12.2,Never,2.7,7,Often,Occasionally,1,4,7,Always,6
+20-08-2025 09:14,Aditi Gupta,18-24,Male,Student,7.2,3.3,Never,4.3,10,Never,Occasionally,1,1,10,Always,3
+17-08-2025 19:00,Ayaan Sharma,18-24,Female,Student,5.2,4.9,Daily,4.9,7,Often,Weekly,1,9,10,Often,2
+16-08-2025 22:02,Vivaan Iyer,18-24,Male,Self-employed,8.9,4.8,Daily,1.8,5,Sometimes,Never,8,3,6,Sometimes,6
+17-08-2025 16:57,Ananya Malhotra,18-24,Male,Student,9.2,9.7,1-2 times,6.8,5,Often,Never,10,5,2,Often,1
+17-08-2025 13:33,Arjun Chopra,18-24,Male,Student,6.3,6.1,1-2 times,3.8,5,Never,Weekly,8,6,3,Never,7
+18-08-2025 04:49,Kavya Verma,18-24,Female,Student,6.5,10.7,3-5 times,4,1,Sometimes,Occasionally,2,8,6,Never,7
+22-08-2025 17:11,Aarav Reddy,18-24,Male,Student,7.3,5,Daily,5.4,8,Sometimes,Occasionally,7,6,4,Often,10
+21-08-2025 04:23,Ananya Das,18-24,Male,Student,7.4,7.8,1-2 times,4.5,1,Often,Occasionally,8,3,6,Sometimes,7
+13-08-2025 12:05,Kavya Das,18-24,Male,Self-employed,7.8,4.5,1-2 times,5.9,4,Sometimes,Occasionally,8,6,1,Never,10
+20-08-2025 13:10,Diya Gupta,18-24,Male,Student,9.4,13.4,1-2 times,4.6,9,Sometimes,Never,10,1,10,Never,1
+20-08-2025 07:44,Vivaan Mehta,18-24,Female,Student,6.8,3.4,3-5 times,2.8,9,Sometimes,Never,7,4,1,Often,4
+20-08-2025 05:45,Kavya Verma,18-24,Female,Student,6,7.9,Never,4.7,5,Sometimes,Occasionally,5,6,3,Sometimes,7
+14-08-2025 00:10,Aditya Kumar,18-24,Male,Student,5.3,8.9,1-2 times,1.7,4,Sometimes,Occasionally,1,7,8,Often,9
+13-08-2025 13:51,Kavya Verma,18-24,Male,Student,6.1,8.2,1-2 times,4.2,3,Never,Weekly,9,10,8,Never,5
+17-08-2025 11:14,Shruti Chopra,18-24,Male,Student,7,6.4,3-5 times,3.9,3,Always,Weekly,7,3,4,Often,2
+21-08-2025 04:09,Vivaan Gupta,18-24,Male,Student,9.2,6.6,Never,3.6,5,Often,Occasionally,2,9,6,Often,7
+16-08-2025 17:57,Arjun Kapoor,18-24,Male,Student,6.4,7.1,1-2 times,3.7,10,Always,Weekly,6,7,8,Sometimes,10
+21-08-2025 23:54,Shruti Mehta,18-24,Male,Student,7.3,6.6,1-2 times,0.2,1,Never,Occasionally,2,1,7,Sometimes,1
+22-08-2025 16:35,Aditya Patel,18-24,Male,Student,7,9.9,1-2 times,2.9,5,Often,Occasionally,1,2,7,Never,7
+14-08-2025 03:08,Vihaan Iyer,18-24,Female,Student,8.4,13.6,Never,4.2,6,Often,Weekly,7,1,4,Always,6
+15-08-2025 17:11,Pooja Reddy,18-24,Female,Student,10,5.3,1-2 times,4.3,7,Sometimes,Occasionally,2,9,9,Sometimes,7
+15-08-2025 01:37,Arnav Kapoor,18-24,Male,Student,6.4,2.9,1-2 times,1.9,9,Sometimes,Occasionally,2,9,10,Always,10
+15-08-2025 01:14,Nisha Kumar,18-24,Male,Student,6.4,6.7,1-2 times,6.5,3,Sometimes,Never,5,7,6,Sometimes,3
+18-08-2025 23:44,Sneha Agarwal,18-24,Female,Student,8.3,14.7,1-2 times,2.3,2,Often,Occasionally,5,10,3,Often,3
